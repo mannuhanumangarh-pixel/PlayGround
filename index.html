@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101114" />
+  <title>Mic Check — Rapper Life Simulator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="Mic Check home"><span class="brand-mark">MC<span>✳</span></span><span class="brand-name">MIC CHECK<small>THE GRIND IS REAL</small></span></a>
+      <div class="side-label">YOUR WORLD</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="home"><span class="nav-icon">▦</span>Dashboard <span class="nav-dot"></span></button>
+        <button class="nav-item" data-view="studio"><span class="nav-icon">◉</span>The studio</button>
+        <button class="nav-item" data-view="career"><span class="nav-icon">♫</span>Discography</button>
+        <button class="nav-item" data-view="city"><span class="nav-icon">⌖</span>Explore city</button>
+        <button class="nav-item" data-view="scene"><span class="nav-icon">♧</span>The scene</button>
+      </nav>
+      <div class="side-spacer"></div>
+      <div class="sidebar-bottom">
+        <div class="season-card"><div class="season-top"><span class="live-dot"></span> SEASON 01</div><strong>FROM THE<br>GROUND UP.</strong><div class="season-progress"><i></i></div><div class="season-foot"><span>Indie legend</span><span id="seasonProgress">0%</span></div></div>
+        <button class="nav-item settings-btn" id="saveBtn"><span class="nav-icon">◷</span>Save & continue</button>
+        <div class="profile-mini"><div class="avatar-mini" id="sideAvatar">?</div><div><b id="sideName">New artist</b><small>Independent artist</small></div><span class="online-dot"></span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar"><div class="mobile-brand">MC<span>✳</span> <b>MIC CHECK</b></div><div class="breadcrumb" id="breadcrumb">YOUR CAREER <span>/</span> DASHBOARD</div><div class="top-actions"><div class="weather"><span>☀</span> Mumbai · 28°</div><button class="icon-btn" id="soundBtn" title="Toggle sound" aria-label="Toggle sound">♫</button><button class="top-avatar" id="topAvatar">?</button></div></header>
+      <div class="page-content" id="pageContent"></div>
+    </main>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
